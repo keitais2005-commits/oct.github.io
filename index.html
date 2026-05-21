@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bowling Game</title>
+
+  <style>
+    body{
+      background:#111827;
+      color:white;
+      text-align:center;
+      font-family:sans-serif;
+      padding-top:50px;
+    }
+
+    button{
+      padding:15px 30px;
+      font-size:20px;
+      border:none;
+      border-radius:12px;
+      background:#f59e0b;
+      cursor:pointer;
+    }
+
+    #result{
+      margin-top:30px;
+      font-size:28px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Bowling Game Demo</h1>
+
+  <p>JavaScriptで簡単なボウリング演出</p>
+
+  <button onclick="bowl()">
+    BOWL!
+  </button>
+
+  <div id="result"></div>
+
+  <script>
+    function bowl(){
+      const pins = Math.floor(Math.random() * 11);
+
+      if(pins === 10){
+        document.getElementById("result").innerHTML =
+          "🎳 STRIKE!!";
+      }else{
+        document.getElementById("result").innerHTML =
+          pins + " pins knocked down!";
+      }
+    }
+  </script>
+
+</body>
+</html>
